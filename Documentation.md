@@ -1,6 +1,6 @@
 Welcome to the MediaPicker documentation wiki!
 
-How to customize single image/video picker
+[How to customize single image/video picker](https://github.com/CraZyLegenD/MediaPicker/wiki/Single-audio-video-picker-customization)
 
 How to customize multi image/video picker
 
