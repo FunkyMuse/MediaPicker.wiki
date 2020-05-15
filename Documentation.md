@@ -1,1 +1,0 @@
-Information what you can customize in the library's look.
