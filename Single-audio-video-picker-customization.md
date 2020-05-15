@@ -30,7 +30,7 @@ So you have two options on how to customize the picker, it is really user prefer
 Option 1
 ```kotlin
     SingleVideoPicker.dialogPicker(context = this, pickerModifier = {
-            loadingIndicatorTint = R.drawable.ic_checked
+            loadingIndicatorTint = Color.RED
             closeButtonModifier.apply {
 
             }
