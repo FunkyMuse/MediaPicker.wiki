@@ -13,10 +13,10 @@ Where the pickerModifier = {} is a lambda that builds [BaseSinglePickerModifier]
 
 The [BaseSinglePickerModifier](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/base/BaseSinglePickerModifier.kt) has 
 ```kotlin
-    val titleTextModifier: TitleTextModifier = TitleTextModifier(),
-    val viewHolderPlaceholderModifier: ImageModifier = ImageModifier(),
-    val noContentTextModifier: TitleTextModifier = TitleTextModifier(),
-    var loadingIndicatorTint: Int? = null
+    titleTextModifier: TitleTextModifier
+    viewHolderPlaceholderModifier: ImageModifier
+    noContentTextModifier: TitleTextModifier
+    loadingIndicatorTint: Int?
 ```
 
 So you have two options on how to customize the picker, it is really user preference, whether you choose to do one approach or the other it's up to you, do note that if you're using
