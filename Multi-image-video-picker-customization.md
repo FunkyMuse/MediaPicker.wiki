@@ -32,7 +32,7 @@ So you have two options on how to customize the picker, it is really user prefer
 
 ```
 
-Use a lambda [function](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/base/BaseSinglePickerModifier.kt#L21)
+Use a lambda [function](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/base/BaseMultiPickerModifier.kt#L38)
 ```kotlin
    setupBaseMultiPicker(
                     tintForLoadingProgressBar = ContextCompat.getColor(this@MainActivity, R.color.colorPrimaryDark),
