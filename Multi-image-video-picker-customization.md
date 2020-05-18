@@ -4,7 +4,7 @@ You'd be calling a picker using
 
 ```kotlin
     //multi picker as simple as
-    MultiVideoPicker.showPicker(context = this){ doSomethingWithTheImageList(it) }
+    MultiImagePicker.showPicker(context = this){ doSomethingWithTheImageList(it) }
     MultiVideoPicker.showPicker(context = this){ doSomethingWithTheVideoList(it) }
 
 ```
