@@ -109,7 +109,7 @@ MultiVideoPicker.showPicker(this, {
 
 **_viewHolderPlaceholderModifier_** lambda receives the parameters of the [ImageModifier](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/single/ImageModifier.kt#L21) and it serves to a placeholder when loading the thumbnails for images/videos
 
-**_noContentTextModifier_** lambda receives the parameters of the [TitleTextModifier](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/TitleTextModifier.kt#L22) and it serves to show a text when there's no audios/videos on the device
+**_noContentTextModifier_** lambda receives the parameters of the [TitleTextModifier](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/TitleTextModifier.kt#L22) and it serves to show a text when there's no images/videos on the device
 
 **_loadingIndicatorTint_** receives a color, Color.X color or ContextCompat.getColor
 
