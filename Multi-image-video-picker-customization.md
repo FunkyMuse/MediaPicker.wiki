@@ -119,7 +119,7 @@ _**selectIconModifier**_ lambda receives the parameters of the [SelectIconModifi
 
 _**unSelectIconModifier**_ lambda receives the parameters of the [SelectIconModifier](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/multi/SelectIconModifier.kt#L19) and it serves to customize the icon/image when you un-select an image/video
 
-**_indicatorsGravity_** receives a gravity one of [TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/base/BaseMultiPickerModifier.kt#L34) the default is BOTTOM_RIGHT
+**_indicatorsGravity_** receives a gravity one of [TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT](https://github.com/CraZyLegenD/MediaPicker/blob/master/core/src/main/java/com/crazylegend/core/modifiers/base/BaseMultiPickerModifier.kt#L34) the default is BOTTOM_RIGHT and sets the gravity for _**selectIconModifier**_ and _**unSelectIconModifier**_
 
 
 
